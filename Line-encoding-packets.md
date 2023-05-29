@@ -33,9 +33,9 @@ points packet (packet type 0x83) encodes line as array of 1D points.
     5555|83|0e|000c|00|01|03|07|003f0040004d004e|f8|aaaa|
                 │    │  │  │  │  └ Point data (0x003f, 0x0040, 0x004d, 0x004e)
                 │    │  │  │  └─── Repeat count
-                │    │  │  └────── Pixel count (right)  00000000
-                │    │  └───────── Pixel count (middle) 00000001
-                │    └──────────── Pixel count (left)   fffe0000
+                │    │  │  └────── Pixel count (right)
+                │    │  └───────── Pixel count (middle)
+                │    └──────────── Pixel count (left)
                 └───────────────── Line count
 
 This packet will print 7 lines with points.
