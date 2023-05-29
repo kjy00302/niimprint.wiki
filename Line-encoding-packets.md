@@ -2,7 +2,7 @@ Niimbot uses three types of packet to print image.
 
 All three packet type has repeat count. So, repetition of same data can be reduced to one packet.
 
-Currently niimprint's encoder only uses bitmap packet without optimization.
+Currently niimprint's encoder only uses line packet without optimization.
 
 _(Common packet fields are omitted for clarity.)_
 
